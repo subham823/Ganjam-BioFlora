@@ -2,17 +2,19 @@
 [
   {
     "id": "GBF-MANGO-001",
-    "scientificName": "Mangifera indica L.",
+    "localName": "Mango",
     "commonName": "Mango",
     "displayName": "Mango Tree",
+    "scientificName": "Mangifera indica L.",
     "family": "Anacardiaceae",
-    "order": "Sapindales", 
+    "order": "Sapindales",
     "genus": "Mangifera",
     "species": "indica",
     "kingdom": "Plantae",
     "division": "Tracheophyta",
     "class": "Magnoliopsida",
     "type": "Evergreen Fruit Tree",
+    "location": "Ganjam District, Odisha, India",
     "nativeRange": "South Asia",
     "studyRegion": "Ganjam District, Odisha, India",
     "localOccurrenceStatus": "Requires field verification",
@@ -21,9 +23,9 @@
 
     "botanicalDescription": {
       "habit": "Large evergreen tree with a spreading crown.",
-      "root": "Generally develops a strong primary root system with lateral roots.",
+      "root": "Strong primary root system with lateral roots.",
       "stem": "Woody, perennial and branched.",
-      "bark": "Usually greyish-brown and rough with age.",
+      "bark": "Greyish-brown and rough with age.",
       "leaves": "Simple, alternate, petiolate and leathery.",
       "leafShape": "Lanceolate to oblong-lanceolate.",
       "leafVenation": "Pinnate reticulate venation.",
@@ -55,7 +57,7 @@
 
     "phenology": {
       "leafing": "New leaf flushes occur periodically.",
-      "flowering": "Seasonal; timing varies with climate and cultivar.",
+      "flowering": "Seasonal; varies with climate and cultivar.",
       "fruiting": "Seasonal; varies by cultivar and location."
     },
 
@@ -82,12 +84,12 @@
           "reportedIn": "Mango pulp"
         }
       ],
-      "note": "Reported compounds vary according to cultivar, plant part, maturity and analytical method. Their presence and concentration in local Ganjam samples have not been measured."
+      "note": "Reported compounds vary with cultivar, plant part, maturity and analytical method. Ganjam samples have not been experimentally analysed."
     },
 
     "nutritionalComposition": {
       "fruit": "Mango pulp contains carbohydrates, dietary fibre, vitamin C and carotenoids.",
-      "variation": "Nutritional composition varies with cultivar and fruit maturity."
+      "variation": "Composition varies with cultivar and fruit maturity."
     },
 
     "ecologicalImportance": [
@@ -98,10 +100,10 @@
     ],
 
     "traditionalUses": {
-      "fruit": "Consumed as a fresh fruit and used in food preparations.",
+      "fruit": "Consumed fresh and used in food preparations.",
       "leaves": "Used in some regional cultural practices.",
       "seed": "Used in certain traditional food and household practices.",
-      "evidenceNote": "These are general reported uses, not evidence of medical effectiveness."
+      "evidenceNote": "Traditional uses do not establish medical effectiveness."
     },
 
     "researchAreas": [
@@ -119,20 +121,10 @@
       "district": "Ganjam",
       "state": "Odisha",
       "country": "India",
-      "districtMap": "To be added",
       "verifiedLocations": [],
       "potentialLocations": [],
       "verificationStatus": "Local field records required",
-      "note": "Do not interpret an empty location list as proof of absence. Add coordinates only after confirming the tree's presence."
-    },
-
-    "mapSettings": {
-      "technology": "Leaflet.js",
-      "mapSource": "OpenStreetMap",
-      "districtBoundary": "To be added from a verified geographic dataset",
-      "showDistrictMap": true,
-      "showLocationMarkers": true,
-      "showCombinedMap": true
+      "note": "Add specific locations only after confirming tree presence."
     },
 
     "researchEvidence": {
@@ -144,7 +136,7 @@
 
     "references": [
       {
-        "title": "Plants of the World Online - Mangifera indica",
+        "title": "Plants of the World Online",
         "organization": "Royal Botanic Gardens, Kew",
         "url": "https://powo.science.kew.org/"
       },
@@ -152,14 +144,9 @@
         "title": "World Flora Online",
         "organization": "World Flora Online",
         "url": "https://www.worldfloraonline.org/"
-      },
-      {
-        "title": "Plants Database",
-        "organization": "USDA",
-        "url": "https://plants.usda.gov/"
       }
     ],
 
-    "sourceNote": "Scientific profile prepared as a preliminary educational dataset. Ganjam-specific occurrence, local names, coordinates and chemical composition require independent verification."
+    "sourceNote": "Preliminary educational dataset. Ganjam-specific occurrence, coordinates and chemical composition require independent verification."
   }
 ]
