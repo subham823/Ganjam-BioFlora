@@ -1,15 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="google-site-verification" content="EYMIJmEGEAfTKcx6c9ha_88Hgh-n8D5md-yFyOl3rus" />
-    <title>Ganjam BioFlora</title>
-
-    <link rel="stylesheet" href="css/style.css">
-</head>
-
-<body>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+        <meta name="google-site-verification"
+              content="EYMIJmEGEAfTKcx6c9ha_88Hgh-n8D5md-yFyOl3rus" />
+    
+        <title>Ganjam BioFlora</title>
+    
+        <link rel="stylesheet" href="css/style.css">
+    
+        <!-- Leaflet Map CSS -->
+        <link
+            rel="stylesheet"
+            href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        />
+    </head>
+ <body>
 
     <!-- Navigation --> 
     <div class="nav-links">
@@ -212,14 +220,30 @@
         <h2>Research Hub</h2>
     </div>
 
-    <div class="research-panel">
-
-        <h3>📚 Scientific Research Resources</h3>
-
-        <p>
-            Explore trusted scientific databases and literature
-            for plant taxonomy, molecular biology and biotechnology.
-        </p>
+    <section class="detail-section">
+        <section class="detail-section">
+            <h3>🗺️ Mango Tree Locations – Ganjam</h3>
+        
+            <div class="mango-map-layout">
+        
+                <div id="mangoMap"></div>
+        
+                <div class="mango-image-box">
+                    <img
+                        src="images/mango-tree.jpg"
+                        alt="Mango Tree"
+                    >
+                    <p>Mangifera indica L.</p>
+                </div>
+        
+            </div>
+        
+            <p class="map-note">
+                Map shows the general Ganjam region.
+                Individual tree locations require field verification.
+            </p>
+        
+         </section>
 
         <ul>
             <li>
@@ -249,9 +273,12 @@
 
     </div>
 
-</section>
-<script src="js/script.js"></script>
-<script src="js/app.js"></script>
+ </section>
+     <script src="js/script.js"></script>
 
-</body>
-</html>
+    <!-- Leaflet Map JavaScript -->
+         <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+ <script src="js/app.js"></script>
+
+ </body>
+ </html>

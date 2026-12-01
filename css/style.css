@@ -723,3 +723,47 @@ footer p {
     font-size: 13px;
     margin-top: 15px;
 }
+
+.mango-map-layout {
+    display: flex;
+    gap: 15px;
+    align-items: stretch;
+}
+
+#mangoMap {
+    flex: 1;
+    min-width: 0;
+    height: 350px;
+    border-radius: 12px;
+}
+
+.mango-image-box {
+    width: 130px;
+    text-align: center;
+}
+
+.mango-image-box img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.mango-image-box p {
+    font-style: italic;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .mango-map-layout {
+        flex-direction: column;
+    }
+
+    .mango-image-box {
+        width: 100%;
+    }
+
+    .mango-image-box img {
+        width: 130px;
+    }
+}

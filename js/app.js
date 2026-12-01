@@ -295,6 +295,18 @@ function showPlantDetails(id) {
                 <p><strong>Verification:</strong> ${distribution.verificationStatus || "Pending"}</p>
                 <p>${distribution.note || ""}</p>
             </section>
+                      <section class="detail-section">
+                <h3>🗺️ Mango Tree Location Map</h3>
+                <p>Location: Ganjam District, Odisha, India</p>
+
+                <div id="mangoMap"
+                     style="width:100%; height:350px; border-radius:12px;">
+                </div>
+
+                <p class="map-note">
+                    Specific tree locations are pending field verification.
+                </p>
+            </section>        
 
             <section class="detail-section">
                 <h3>📊 Research Evidence</h3>
@@ -317,7 +329,32 @@ function showPlantDetails(id) {
     `;
 
     document.body.appendChild(modal);
+// ----------------------------------------
+// Ganjam District Interactive Map
+// ----------------------------------------
 
+ const mapElement = modal.querySelector("#mangoMap");
+
+ if (mapElement && window.L) {
+
+    const map = L.map(mapElement).setView(
+        [19.35, 84.98],
+        9
+    );
+
+    L.tileLayer(
+        "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+        {
+            attribution: "&copy; OpenStreetMap contributors",
+            maxZoom: 19
+        }
+    ).addTo(map);
+
+    // Refresh map dimensions after modal opens
+    setTimeout(() => {
+        map.invalidateSize();
+    }, 200);
+}
     modal.querySelector(".close-modal").addEventListener("click", () => {
         modal.remove();
     });
